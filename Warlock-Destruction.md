@@ -20,3 +20,6 @@ SBA cycles the single-target rotation (Icy Veins Easy Mode, Midnight Season 1):
 - Incinerate (`29722`)
 
 Hero talent trees: Diabolist, Hellcaller.
+
+---
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
