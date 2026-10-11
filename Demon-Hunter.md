@@ -2,9 +2,9 @@ Battle.net class ID: `12`
 
 ## Specializations
 
+- [[Demon Hunter Devourer]]
 - [[Demon Hunter Havoc]]
 - [[Demon Hunter Vengeance]]
-- [[Demon Hunter Devourer]]
 
 ## Queries
 

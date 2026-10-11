@@ -3,8 +3,8 @@ Battle.net class ID: `10`
 ## Specializations
 
 - [[Monk Brewmaster]]
-- [[Monk Windwalker]]
 - [[Monk Mistweaver]]
+- [[Monk Windwalker]]
 
 ## Queries
 

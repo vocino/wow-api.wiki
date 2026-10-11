@@ -2,9 +2,9 @@ Battle.net class ID: `13`
 
 ## Specializations
 
+- [[Evoker Augmentation]]
 - [[Evoker Devastation]]
 - [[Evoker Preservation]]
-- [[Evoker Augmentation]]
 
 ## Queries
 
