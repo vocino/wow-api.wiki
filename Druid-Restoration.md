@@ -30,4 +30,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Combat Assistant and One-Button do not work for healing — they only use damage spells (just cast Wrath instead) and do not work at all in Bear Form.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

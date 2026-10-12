@@ -27,4 +27,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Guide states one-button Combat Assistant is a significant throughput decrease (~40% less DPS) and does not use Word of Glory or Avenging Wrath, with potential survival concerns.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

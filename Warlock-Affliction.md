@@ -22,4 +22,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Assisted Highlight adequately accurate single-target, limited multitarget; struggles with DoT uptime (no Pandemic logic), multitarget, and cooldown usage. SBA costs 5-10% dps via longer GCD.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

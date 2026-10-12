@@ -27,4 +27,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Generic Combat Assistant text: Assisted Highlight loses ~5% vs manual; Single-Button Assistant adds 25% GCD penalty (~20-25% loss), recommended only for new players/trivial content. Cooldowns (Avatar, Sweeping Strikes) can be macroed to SBA or used manually.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

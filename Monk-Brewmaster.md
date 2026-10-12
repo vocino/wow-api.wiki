@@ -26,4 +26,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Guide: Combat Assistant performs a simplified damage rotation with an increased cooldown between presses; penalty is small for Brewmaster and can help manage Blackout Combo; defensives and Invoke Niuzao, the Black Ox must still be used manually. Apex talent Bring Me Another turns Brew usage into free Empty Barrel casts replacing Keg Smash.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

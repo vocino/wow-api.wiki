@@ -23,4 +23,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Guide's Rotation Assist section: tool does not use Void Metamorphosis, Collapsing Star, or The Hunt (major cooldowns), costing roughly half the spec's damage (-53% to -67% in their sims); recommends avoiding it, or Annihilator build if it must be used.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

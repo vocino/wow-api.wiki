@@ -24,4 +24,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Assisted Highlight ~5-10% less DPS, Single-Button Assistant ~15% less vs optimal play (assuming perfect cooldown usage); no spec-specific SBA exclusions noted.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

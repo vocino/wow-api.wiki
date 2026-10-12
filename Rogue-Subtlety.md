@@ -26,4 +26,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 One-Button-Rotation is ~10% less DPS single-target and 15%+ less in AoE; the Combat Assistant (highlight) has no GCD penalty so the gap is much smaller and acceptable.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

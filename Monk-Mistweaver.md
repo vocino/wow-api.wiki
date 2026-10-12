@@ -27,4 +27,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Guide: Combat Assistant does not help healing due to its dynamic nature, only the DPS rotation; because DPS is tied into healing via Jadefire Teachings, using it may do more harm than good. No strict priority list; order below follows the guide's Single Target Healing, Raid Healing, and Cooldowns sections.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

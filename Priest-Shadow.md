@@ -27,4 +27,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Assistant covers common rotational spells only; manually weave Voidform, Power Infusion, on-use trinkets, combat potion, and racials. Expect roughly 15% less DPS than manual play due to increased base GCD.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

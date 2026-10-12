@@ -27,4 +27,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Assisted Combat is not recommended for Outlaw: the GCD increase alone costs ~25-30% DPS (spec relies on 0.8s GCD during Adrenaline Rush) and it fails to use high-impact cooldowns correctly.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

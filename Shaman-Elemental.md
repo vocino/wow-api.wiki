@@ -23,4 +23,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Guide recommends AGAINST Single-Button Rotation (built-in GCD penalty is a massive DPS loss); Button Highlight is a more reasonable practice aid but still worse than a proper rotation and gives bad advice at times.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

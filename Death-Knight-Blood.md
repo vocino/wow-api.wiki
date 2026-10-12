@@ -24,4 +24,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Combat Assistant one-button mode is a downgrade but viable while levelling; it casts Dancing Rune Weapon and Reaper's Mark (reversed priority) plus reactive Death Strike, but stays behind offensively and defensively.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

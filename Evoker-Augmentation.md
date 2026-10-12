@@ -26,4 +26,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Single-Button assistant is 5.4% behind manual play; highlighting has no real loss. Known issues: re-pressing too fast cancels Empower spells (Fire Breath/Upheaval) instead of queueing; assistant won't recommend Hover and can get stuck suggesting Empowers while moving. It does not use cooldowns (Breath of Eons, Tip the Scales, Time Skip, trinkets, potion, Hover) — weave them manually and keep Eruption/Living Flame/Azure Strike keybound.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

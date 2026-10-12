@@ -24,4 +24,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 One-button assistant ~20% DPS loss vs optimal manual play; highlight assistant ~10% loss (no GCD penalty but follows Blizzard rotation, not simcraft-optimized). Guide recommends using both when learning Devastation. Excluded: Engulf (absent from current game data; removed in 12.0 per patch notes).
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

@@ -23,4 +23,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Combat Assistant costs ~10% DPS single-target (less on Frostfire than Spellslinger), ~10% worse again on AoE. One-button mode adds ~10% more (~20% ST, ~30% AoE total loss).
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

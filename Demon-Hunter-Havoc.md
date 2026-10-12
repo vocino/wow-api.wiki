@@ -28,4 +28,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Guide's Rotation Assist section: tool never recommends Metamorphosis, The Hunt, Felblade, Fel Rush, or Vengeful Retreat (cooldowns + displacement excluded); excluding Felblade disrupts Fury flow. Recommends Fel-Scarred builds and provides Rotation Assist talent codes.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

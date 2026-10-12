@@ -22,4 +22,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Assisted Highlight adequately accurate single-target; Summon Demonic Tyrant entirely missing from Combat Assistant and Implosion not supported; struggles with multitarget and cooldown setup.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

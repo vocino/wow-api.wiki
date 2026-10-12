@@ -26,4 +26,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Rotation Helper ~6-10% DPS loss vs perfect play; one-button mode ~13-15% total.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

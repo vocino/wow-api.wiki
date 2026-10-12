@@ -31,4 +31,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Combat Assistant alternates Flame Shock/Lava Burst/Lightning Bolt on <=2 targets or spams Chain Lightning on 3+; guide calls it a great feature for starting players to free DPS buttons while healing.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

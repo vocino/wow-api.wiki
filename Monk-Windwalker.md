@@ -24,4 +24,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Guide: Combat Assistant performs a simplified rotation at a 15-30% DPS loss in sims but may help inexperienced players; defensives and Invoke Xuen, the White Tiger must still be used manually; assistant cannot pause during Fists of Fury channel, so guide recommends a /stopmacro [channeling] + /cast Single-Button Assistant macro.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

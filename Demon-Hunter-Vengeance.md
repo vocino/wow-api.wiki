@@ -28,4 +28,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Guide states the Single-Button Assistant is currently broken: it does not use Fracture, breaking it completely for both hero talents; recommends not using it until fixed.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

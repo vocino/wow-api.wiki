@@ -26,4 +26,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 SBA/Assisted Highlight is a fine starting point at ~5-10% less DPS than perfect play as long as cooldowns are used manually (the one-button rotation will not use them). It does not use Crimson Tempest in AoE, a massive DPS loss unless pressed manually.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

@@ -20,4 +20,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Combat Assistant does not help healers heal; it is a 1-button damage rotation only. It ignores movement and never suggests long-cooldown spells such as Halo or Apotheosis.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

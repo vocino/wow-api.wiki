@@ -23,4 +23,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Assisted Highlight loses ~20-25% damage; Single-Button Assistant loses another ~5% (~25-30% total). Neither casts/highlights Arcane Surge, racials, or trinkets (use manually). SBA casts Arcane Explosion at 3+ targets and Arcane Orb as part of its rotation.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

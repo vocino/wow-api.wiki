@@ -17,4 +17,4 @@ Class guides and specialization notes, backed by Battle.net API queries.
 - [[Warrior]]
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

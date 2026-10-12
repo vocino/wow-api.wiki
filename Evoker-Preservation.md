@@ -23,4 +23,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Combat Assistant will NOT cast healing spells; it only casts Fire Breath and Living Flame (damage). Guide does not recommend it as a single key since Living Flame casts will only deal damage and there are times to Living Flame without Fire Breath.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

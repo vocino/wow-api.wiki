@@ -22,4 +22,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Assisted Highlight loses ~10-20% damage. Single-Button Assistant loses ~30-40% because its GCD penalty blocks queueing spells together (e.g. Fireball into Pyroblast) and hurts Fire's many instant casts. Neither casts/highlights Combustion, racials, or trinkets (use Combustion on cooldown manually).
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*

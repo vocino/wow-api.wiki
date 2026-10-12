@@ -27,4 +27,4 @@ Abilities SBA cycles through, in priority order ([guide](https://www.icy-veins.c
 Blizzard Rotation Assist improved in Midnight and is a reasonable jumping-off point to learn the spec, but costs performance (25% GCD penalty on single-button) and will NOT cast Ascendance, racials, on-use trinkets, movement, defensive or CC abilities; Totemic fares better since it doesn't take Ascendance.
 
 ---
-*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-11.*
+*Game data: `static-12.1.0_68914-us`, retrieved 2026-10-12.*
